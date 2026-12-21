@@ -27,18 +27,20 @@
 - Python >= 3.10
 - pip
 
-### 从 PyPI 安装（推荐）
+### 从源码安装（推荐）
+
+> 本项目的 PyPI 包尚未发布，请暂时从源码安装。
 
 ```bash
-pip install mcp-server-ispace-wiki
-```
-
-### 从源码安装
-
-```bash
-git clone https://github.com/KerwinJ/mcp-server-ispace-wiki.git
+git clone https://github.com/ispace-top/mcp-server-ispace-wiki.git
 cd mcp-server-ispace-wiki
 pip install -e .
+```
+
+也可以不克隆，直接用 pip 从 GitHub 安装：
+
+```bash
+pip install "git+https://github.com/ispace-top/mcp-server-ispace-wiki.git"
 ```
 
 ## 配置
