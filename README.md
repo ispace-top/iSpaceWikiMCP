@@ -2,6 +2,11 @@
 
 让 AI 助手（Claude Code、Claude Desktop 等）能够直接操作 [爱思文档](https://github.com/ispace-top/ispace_doc) 系统。
 
+<p align="center">
+  <a href="https://github.com/ispace-top/mcp-server-ispace-wiki/stargazers"><img src="https://img.shields.io/github/stars/ispace-top/mcp-server-ispace-wiki?style=flat-square&color=e8b44c" alt="Stars"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="License: MIT"></a>
+</p>
+
 ## 功能概览
 
 | 分类 | 能力 |
@@ -189,3 +194,7 @@ git tag v1.1.0 && git push origin v1.1.0  # 发布到 GitHub
 ## License
 
 MIT
+
+---
+
+如果这个 MCP Server 对你有帮助，欢迎点一个 ⭐ [Star](https://github.com/ispace-top/mcp-server-ispace-wiki/stargazers)，或把问题提到 [Issues](https://github.com/ispace-top/mcp-server-ispace-wiki/issues)。
