@@ -140,23 +140,6 @@ ISPACE_WIKI_VERIFY_SSL=false   # 自签名证书时设为 false
 **恢复文档**
 > "恢复刚才误删的文档 /pages/700/"
 
-## 项目结构
-
-```
-mcp-server-ispace-wiki/
-├── pyproject.toml              # 项目元数据和依赖
-├── README.md                   # 本文档
-├── SKILL.md                    # AI 工作流程指南（12 个流程，32 个工具详解）
-├── .env.example                # 环境变量模板
-├── .gitignore
-└── src/
-    └── ispace_wiki_mcp/
-        ├── __init__.py
-        ├── server.py           # MCP Server 入口
-        ├── wiki_client.py      # HTTP 客户端
-        └── models.py           # 数据模型
-```
-
 ## 常见问题
 
 ### Q: 自签名 SSL 证书报错？
@@ -174,22 +157,6 @@ mcp-server-ispace-wiki/
 ### Q: 如何在多台机器上使用？
 
 每台机器安装 `mcp-server-ispace-wiki` 并配置相同的环境变量即可，不需要共享 session。
-
-## 开发
-
-```bash
-pip install -e ".[dev]"
-pytest
-python -m ispace_wiki_mcp.server   # 本地调试
-```
-
-## 发布
-
-```bash
-pip install build && python -m build    # 构建
-pip install twine && twine upload dist/* # 发布到 PyPI
-git tag v1.1.0 && git push origin v1.1.0  # 发布到 GitHub
-```
 
 ## License
 
