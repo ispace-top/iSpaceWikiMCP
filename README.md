@@ -1,9 +1,9 @@
-# MCP Server for 爱思文档 (iSpace Wiki)
+# iSpaceWikiMCP — 爱思文档 MCP Server
 
-让 AI 助手（Claude Code、Claude Desktop 等）能够直接操作 [爱思文档](https://github.com/ispace-top/ispace_doc) 系统。
+iSpaceWikiMCP 是爱思文档（iSpaceDoc）的 MCP Server，让 AI 助手（Claude Code、Claude Desktop 等）能够直接操作 [爱思文档](https://github.com/ispace-top/iSpaceDoc) 系统。
 
 <p align="center">
-  <a href="https://github.com/ispace-top/mcp-server-ispace-wiki/stargazers"><img src="https://img.shields.io/github/stars/ispace-top/mcp-server-ispace-wiki?style=flat-square&color=e8b44c" alt="Stars"></a>
+  <a href="https://github.com/ispace-top/iSpaceWikiMCP/stargazers"><img src="https://img.shields.io/github/stars/ispace-top/iSpaceWikiMCP?style=flat-square&color=e8b44c" alt="Stars"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="License: MIT"></a>
 </p>
 
@@ -36,16 +36,18 @@
 
 > 本项目的 PyPI 包尚未发布，请暂时从源码安装。
 
+> 仓库名已统一为 `iSpaceWikiMCP`；Python 包名仍为 `mcp-server-ispace-wiki`，命令行入口为 `ispace-wiki-mcp`。
+
 ```bash
-git clone https://github.com/ispace-top/mcp-server-ispace-wiki.git
-cd mcp-server-ispace-wiki
+git clone https://github.com/ispace-top/iSpaceWikiMCP.git
+cd iSpaceWikiMCP
 pip install -e .
 ```
 
 也可以不克隆，直接用 pip 从 GitHub 安装：
 
 ```bash
-pip install "git+https://github.com/ispace-top/mcp-server-ispace-wiki.git"
+pip install "git+https://github.com/ispace-top/iSpaceWikiMCP.git"
 ```
 
 ## 配置
@@ -164,4 +166,4 @@ MIT
 
 ---
 
-如果这个 MCP Server 对你有帮助，欢迎点一个 ⭐ [Star](https://github.com/ispace-top/mcp-server-ispace-wiki/stargazers)，或把问题提到 [Issues](https://github.com/ispace-top/mcp-server-ispace-wiki/issues)。
+如果这个 MCP Server 对你有帮助，欢迎点一个 ⭐ [Star](https://github.com/ispace-top/iSpaceWikiMCP/stargazers)，或把问题提到 [Issues](https://github.com/ispace-top/iSpaceWikiMCP/issues)。
